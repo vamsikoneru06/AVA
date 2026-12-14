@@ -1,0 +1,92 @@
+{
+  "Naive_Baseline": {
+    "step_history": [
+      {
+        "phase1_dev": 77.78
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 50.0
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 0.0,
+        "phase3_travel": 44.44
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 0.0,
+        "phase3_travel": 0.0,
+        "phase4_habits": 5.56
+      }
+    ],
+    "final_phase_accuracies": {
+      "phase1_dev": 0.0,
+      "phase2_academics": 0.0,
+      "phase3_travel": 0.0,
+      "phase4_habits": 5.56
+    },
+    "average_final_accuracy": 1.39,
+    "phase1_final_retention": 0.0
+  },
+  "EWC_Only": {
+    "step_history": [
+      {
+        "phase1_dev": 77.78
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 50.0
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 0.0,
+        "phase3_travel": 44.44
+      },
+      {
+        "phase1_dev": 0.0,
+        "phase2_academics": 0.0,
+        "phase3_travel": 0.0,
+        "phase4_habits": 5.56
+      }
+    ],
+    "final_phase_accuracies": {
+      "phase1_dev": 0.0,
+      "phase2_academics": 0.0,
+      "phase3_travel": 0.0,
+      "phase4_habits": 5.56
+    },
+    "average_final_accuracy": 1.39,
+    "phase1_final_retention": 0.0
+  },
+  "Hybrid_EWC_LoRA_Replay": {
+    "step_history": [
+      {
+        "phase1_dev": 72.22
+      },
+      {
+        "phase1_dev": 88.89,
+        "phase2_academics": 38.89
+      },
+      {
+        "phase1_dev": 61.11,
+        "phase2_academics": 22.22,
+        "phase3_travel": 55.56
+      },
+      {
+        "phase1_dev": 66.67,
+        "phase2_academics": 11.11,
+        "phase3_travel": 55.56,
+        "phase4_habits": 38.89
+      }
+    ],
+    "final_phase_accuracies": {
+      "phase1_dev": 66.67,
+      "phase2_academics": 11.11,
+      "phase3_travel": 55.56,
+      "phase4_habits": 38.89
+    },
+    "average_final_accuracy": 43.06,
+    "phase1_final_retention": 66.67
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "Naive_Baseline": {
+    "final_phase_accuracies": {
+      "phase1_dev": 0.0,
+      "phase2_academics": 0.0,
+      "phase3_travel": 0.0,
+      "phase4_habits": 0.0,
+      "phase5_system_ops": 100.0
+    },
+    "average_final_accuracy": 20.0,
+    "backward_transfer_bwt": -100.0,
+    "forward_transfer_fwt": 42.53,
+    "task_free_router_accuracy": 0.0,
+    "in_dist_accept_rate": 0.0,
+    "ood_rejection_rate": 0.0,
+    "avg_phase_train_ms": 2138.1,
+    "peak_vram_mb": 0.0,
+    "total_intents": 16
+  },
+  "EWC_Only": {
+    "final_phase_accuracies": {
+      "phase1_dev": 0.0,
+      "phase2_academics": 0.0,
+      "phase3_travel": 0.0,
+      "phase4_habits": 0.0,
+      "phase5_system_ops": 100.0
+    },
+    "average_final_accuracy": 20.0,
+    "backward_transfer_bwt": -100.0,
+    "forward_transfer_fwt": 49.83,
+    "task_free_router_accuracy": 0.0,
+    "in_dist_accept_rate": 0.0,
+    "ood_rejection_rate": 0.0,
+    "avg_phase_train_ms": 2106.28,
+    "peak_vram_mb": 0.0,
+    "total_intents": 16
+  },
+  "V3_Full_Hybrid": {
+    "final_phase_accuracies": {
+      "phase1_dev": 100.0,
+      "phase2_academics": 100.0,
+      "phase3_travel": 100.0,
+      "phase4_habits": 100.0,
+      "phase5_system_ops": 100.0
+    },
+    "average_final_accuracy": 100.0,
+    "backward_transfer_bwt": 0.0,
+    "forward_transfer_fwt": 34.2,
+    "task_free_router_accuracy": 96.88,
+    "in_dist_accept_rate": 93.75,
+    "ood_rejection_rate": 80.0,
+    "avg_phase_train_ms": 10750.5,
+    "peak_vram_mb": 0.0,
+    "total_intents": 16
+  }
+}

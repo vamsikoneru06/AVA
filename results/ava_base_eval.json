@@ -1,0 +1,31 @@
+{
+  "brain_version": "1",
+  "intents": 17,
+  "training_phrases": 228,
+  "parameters_shared": 166929,
+  "parameters_lora": 18944,
+  "train_seconds_cpu": 31.7,
+  "heldout_samples": 38,
+  "heldout_top1_accuracy": 0.9211,
+  "heldout_top3_accuracy": 0.9737,
+  "misses": [
+    {
+      "text": "finished my workout",
+      "expected": "habit_log",
+      "got": "todo_done",
+      "confidence": 0.393
+    },
+    {
+      "text": "calculate 250 plus 375",
+      "expected": "calc",
+      "got": "expense_add",
+      "confidence": 0.55
+    },
+    {
+      "text": "will i need a jacket today",
+      "expected": "weather",
+      "got": "briefing",
+      "confidence": 0.341
+    }
+  ]
+}

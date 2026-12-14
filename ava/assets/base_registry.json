@@ -1,0 +1,104 @@
+{
+  "0": {
+    "name": "todo_add",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "1": {
+    "name": "todo_list",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "2": {
+    "name": "todo_done",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "3": {
+    "name": "remind_add",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "4": {
+    "name": "remind_list",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "5": {
+    "name": "note_add",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "6": {
+    "name": "note_list",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "7": {
+    "name": "expense_add",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "8": {
+    "name": "expense_report",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "9": {
+    "name": "habit_log",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "10": {
+    "name": "habit_status",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "11": {
+    "name": "timer",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "12": {
+    "name": "calc",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "13": {
+    "name": "time_date",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "14": {
+    "name": "weather",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "15": {
+    "name": "briefing",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  },
+  "16": {
+    "name": "help",
+    "domain": "daily",
+    "action": "",
+    "created_at": "2026-12-14T23:47:32"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_about": "Held-out phrasings never used in training (ava/intents.py). Used by scripts/train_base.py to report accuracy.",
+  "todo_add": ["add return library books to my todo list", "put schedule haircut on my list", "new task update my resume"],
+  "todo_list": ["what tasks do i have left", "show my to do items"],
+  "todo_done": ["i'm done with the resume", "mark haircut as complete"],
+  "remind_add": ["remind me to check the mail at 4pm", "remind me next tuesday to call grandma", "set a reminder in 2 hours to move the car"],
+  "remind_list": ["what are my upcoming reminders", "show reminders for this week"],
+  "note_add": ["note that the router admin password is on the sticker", "jot down the hotel confirmation is 88213"],
+  "note_list": ["search my notes for hotel", "what notes did i save"],
+  "expense_add": ["spent 45 on gas", "paid 300 for the electrician", "pizza was 22", "i spent 70 on a gift"],
+  "expense_report": ["how much did i spend on gas", "spending this year"],
+  "habit_log": ["i did my evening walk", "finished my workout", "drank my water today"],
+  "habit_status": ["how are my streaks looking", "show habit progress"],
+  "timer": ["set timer 8 minutes", "start a 30 minute study session"],
+  "calc": ["what's 7 times 8", "calculate 250 plus 375"],
+  "time_date": ["what day of the week is it", "how many days until march 1"],
+  "weather": ["will i need a jacket today", "weather in berlin"],
+  "briefing": ["hey ava what's up today", "start my day"],
+  "help": ["what are you able to do"]
+}

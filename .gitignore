@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+*.spec
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Personal runtime data (never commit what you've told AVA)
+checkpoints/
+data/intent_registry.json
+data/user_interactions.jsonl
+.ava/
+
+# Not part of AVA: promo videos, launch reels and social-media material
+ava-reel/
+brag-output/
+launch_video/
+results/linkedin_charts/
+notebooks/04_v3_linkedin_carousel_suite.ipynb
+.github/modernize/

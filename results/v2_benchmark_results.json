@@ -1,0 +1,64 @@
+{
+  "Naive_TaskFree_Baseline": {
+    "step_history": [
+      {
+        "phase1_dev": 50
+      },
+      {
+        "phase1_dev": 0,
+        "phase2_academics": 100
+      },
+      {
+        "phase1_dev": 0,
+        "phase2_academics": 0,
+        "phase3_travel": 50
+      },
+      {
+        "phase1_dev": 0,
+        "phase2_academics": 0,
+        "phase3_travel": 0,
+        "phase4_habits": 66.67
+      }
+    ],
+    "final_phase_accuracies": {
+      "phase1_dev": 0,
+      "phase2_academics": 0,
+      "phase3_travel": 0,
+      "phase4_habits": 66.67
+    },
+    "average_final_accuracy": 16.67,
+    "phase1_final_retention": 0,
+    "task_free_router_accuracy": 0
+  },
+  "V2_Orthogonal_LoRA_Hybrid": {
+    "step_history": [
+      {
+        "phase1_dev": 66.67
+      },
+      {
+        "phase1_dev": 33.33,
+        "phase2_academics": 100
+      },
+      {
+        "phase1_dev": 33.33,
+        "phase2_academics": 33.33,
+        "phase3_travel": 66.67
+      },
+      {
+        "phase1_dev": 33.33,
+        "phase2_academics": 50,
+        "phase3_travel": 83.33,
+        "phase4_habits": 66.67
+      }
+    ],
+    "final_phase_accuracies": {
+      "phase1_dev": 33.33,
+      "phase2_academics": 50,
+      "phase3_travel": 83.33,
+      "phase4_habits": 66.67
+    },
+    "average_final_accuracy": 58.33,
+    "phase1_final_retention": 33.33,
+    "task_free_router_accuracy": 79.17
+  }
+}

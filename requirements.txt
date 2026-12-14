@@ -1,0 +1,7 @@
+numpy>=1.24
+# Research notebooks / benchmark plots:
+matplotlib>=3.8.0
+# Optional NVIDIA GPU acceleration for training (install the wheel matching your CUDA Toolkit),
+# then run AVA with AVA_GPU=1:
+# CUDA 12.x: pip install cupy-cuda12x[ctk]
+# CUDA 13.x: pip install cupy-cuda13x

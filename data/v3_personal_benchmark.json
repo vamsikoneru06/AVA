@@ -1,0 +1,298 @@
+{
+  "phases": {
+    "phase1_dev": {
+      "gpu_telemetry": {
+        "action": "nvidia-smi --query-gpu=utilization.gpu,memory.used,temperature.gpu --format=csv",
+        "examples": [
+          "check rtx 4090 vram usage and temperature",
+          "monitor gpu power draw and memory right now",
+          "show cuda memory allocation across active jobs",
+          "log gpu clock speed and thermal throttling stats",
+          "benchmark batch size vram footprint on laptop gpu",
+          "check how much free vram is left on 4090",
+          "profile fp16 tensor throughput on cuda device",
+          "inspect gpu utilization and fan speed",
+          "verify cuda memory fragmentation during training",
+          "print live gpu temperature and vram load",
+          "show free vram memory and temperature on 4090 gpu",
+          "monitor active cuda gpu utilization and power draw"
+        ]
+      },
+      "debug_tensors": {
+        "action": "python -m pytest -v",
+        "examples": [
+          "debug tensor shape mismatch in backprop pass",
+          "trace why my gradient exploded to nan",
+          "fix matrix multiplication dimension error in lora",
+          "inspect stack trace for numpy broadcasting bug",
+          "step through forward pass activations layer by layer",
+          "find why loss diverged after twenty epochs",
+          "check numerical versus analytical gradient error",
+          "debug memory leak in custom batch loader",
+          "verify svd orthogonal projection matrix rank",
+          "trace failed unit test in continual learning script",
+          "debug gradient nan error in backprop tensor pass",
+          "check svd matrix dimension bug in failed unit test"
+        ]
+      },
+      "git_ops": {
+        "action": "git status -sb",
+        "examples": [
+          "push latest commit to main branch on github",
+          "create feature branch for orthogonal lora update",
+          "check git status and stage modified python files",
+          "resolve merge conflict in assistant v3 module",
+          "squash last three commits before opening pr",
+          "revert last commit without losing local changes",
+          "tag release version three point zero in git",
+          "show git diff for recent tokenizer edits",
+          "pull latest updates from remote origin main",
+          "commit benchmark charts and updated readme",
+          "stage modified files and push git commit to main branch",
+          "show git status and pull latest branch from origin"
+        ]
+      }
+    },
+    "phase2_academics": {
+      "exam_prep": {
+        "action": "echo 'Launching exam revision flashcards...'",
+        "examples": [
+          "quiz me on finite automata and regular expressions",
+          "summarize tcp congestion control for semester exam",
+          "review past question papers for computer networks",
+          "explain pumping lemma proof steps clearly",
+          "drill eight mark questions from automata unit three",
+          "compare dfa and nfa subset construction rules",
+          "practice mcq questions on osi layer routing",
+          "generate concise revision notes on context free grammars",
+          "walk through turing machine halting problem proof",
+          "test me on sliding window protocol formulas",
+          "quiz me on automata pumping lemma and dfa conversion",
+          "review semester exam revision notes on tcp routing protocols"
+        ]
+      },
+      "deadlines": {
+        "action": "echo 'Checking upcoming academic deadlines...'",
+        "examples": [
+          "remind me when the computer networks report is due",
+          "list all pending semester assignment deadlines",
+          "add submission date for automata theory assignment",
+          "check days remaining before final lab viva",
+          "schedule two hours tonight for coursework report",
+          "mark operating systems lab record as submitted",
+          "track all upcoming university portal uploads",
+          "set deadline alert for project review slides",
+          "show due dates for this week homework tasks",
+          "remind me before assignment submission window closes",
+          "list pending assignment deadlines and due dates this week",
+          "check days left before coursework submission deadline closes"
+        ]
+      },
+      "lab_setup": {
+        "action": "echo 'Preparing lab environment...'",
+        "examples": [
+          "prepare starter code for tomorrow practice lab",
+          "verify wireshark packet capture filters for lab",
+          "review tcp socket programming syntax in python",
+          "check required software tools for network practical",
+          "organize lab manual diagrams for final record",
+          "compile c client server program before lab class",
+          "list viva questions for tomorrow practical exam",
+          "pack laptop charger and lab observation notebook",
+          "test ping and traceroute commands for lab sheet",
+          "backup completed lab scripts to project folder",
+          "prepare socket programming code and wireshark tools for lab",
+          "compile practice lab scripts and check practical sheet"
+        ]
+      }
+    },
+    "phase3_travel": {
+      "flight_check": {
+        "action": "echo 'Opening flight fare & seat tracker...'",
+        "examples": [
+          "find nonstop economy flight to rajahmundry friday",
+          "check indigo window seat availability from chennai",
+          "compare student fare tickets for next weekend flight",
+          "add zero cancellation protection to flight booking",
+          "track boarding gate and departure time for flight",
+          "book morning flight with preferred window seat",
+          "check cabin baggage allowance for student fare",
+          "alert me if chennai flight price drops today",
+          "verify web checkin status for evening flight",
+          "show nonstop flight timings back to campus",
+          "check nonstop flight fare and window seat from chennai",
+          "track morning flight boarding gate and web checkin status"
+        ]
+      },
+      "train_status": {
+        "action": "echo 'Checking live rail PNR & running status...'",
+        "examples": [
+          "check irctc train seat availability in third ac",
+          "track live running status of overnight express train",
+          "verify pnr confirmation for weekend rail journey",
+          "check arrival platform number for sleeper train",
+          "find second ac tickets from chennai central",
+          "check irctc ewallet balance before booking rail",
+          "show departure timetable for express railway station",
+          "alert me thirty minutes before train reaches station",
+          "check tatkal booking opening time for tomorrow",
+          "track delay status of night train to rajahmundry",
+          "verify irctc train pnr status and sleeper platform number",
+          "check express train running status and third ac seat availability"
+        ]
+      },
+      "local_ride": {
+        "action": "echo 'Estimating local commute & traffic...'",
+        "examples": [
+          "book a quick bike ride to campus main gate",
+          "check road traffic from kattankulathur to airport",
+          "estimate rapido fare for short ride to station",
+          "find fastest route along omr avoiding evening jam",
+          "call a bike taxi to nearby railway station now",
+          "check shuttle bus timing for morning commute",
+          "compare auto and bike ride wait times nearby",
+          "navigate to airport terminal avoiding highway traffic",
+          "check travel time to tambaram station right now",
+          "book quick drop to local bus stop asap",
+          "book a quick bike taxi ride avoiding highway traffic",
+          "check morning commute travel time and rapido fare to station"
+        ]
+      }
+    },
+    "phase4_habits": {
+      "deep_focus": {
+        "action": "echo 'Enabling Deep Focus Bunker Mode...'",
+        "examples": [
+          "lock in deep work mode mute all pings",
+          "ghost notifications for ninety minutes straight",
+          "start zero distraction coding sprint right now",
+          "silence social apps until pomodoro timer ends",
+          "enable study bunker mode on laptop and phone",
+          "block distracting websites while writing paper",
+          "switch workspace to pure instrumental focus audio",
+          "pause incoming alerts for evening grind session",
+          "enter stealth focus sprint for two hours",
+          "mute discord and phone alerts during research",
+          "enable bunker focus mode and mute all notifications now",
+          "start zero distraction deep work sprint and silence pings"
+        ]
+      },
+      "upi_expense": {
+        "action": "echo 'Logging personal UPI expense...'",
+        "examples": [
+          "log forty rupees upi payment for evening coffee",
+          "record dinner split expense in monthly budget",
+          "track bus ticket spend from today commute",
+          "add stationery purchase to weekly expense sheet",
+          "check total food spending so far this month",
+          "note down monthly subscription renewal charge",
+          "log auto fare paid via qr code scan",
+          "summarize daily upi outflow for this week",
+          "record snacks and tea expense from campus canteen",
+          "add laundry payment to personal expense tracker",
+          "log upi coffee expense in weekly budget tracker",
+          "summarize total monthly upi food and dinner spending"
+        ]
+      },
+      "sleep_routine": {
+        "action": "echo 'Starting Sleep Wind-Down Checklist...'",
+        "examples": [
+          "dim screen warm lights time to wind down",
+          "set morning alarm for seven am sharp tomorrow",
+          "start sleep checklist and close open browser tabs",
+          "enable night shield filter before reading book",
+          "remind me to plug in laptop charger before bed",
+          "queue calm ambient rain audio for sleeping",
+          "log bedtime and silence phone until morning",
+          "wrap up daily tasks and prep tomorrow list",
+          "turn on bedtime do not disturb mode now",
+          "start nightly sleep winddown routine right now",
+          "start bedtime sleep checklist and set morning alarm",
+          "dim screen night filter and queue ambient rain for sleeping"
+        ]
+      }
+    },
+    "phase5_system_ops": {
+      "docker_ops": {
+        "action": "docker ps --format 'table {{.Names}}\\t{{.Status}}\\t{{.Ports}}'",
+        "examples": [
+          "list running docker containers and exposed ports",
+          "rebuild compose service without using build cache",
+          "prune dangling docker images to free disk space",
+          "tail live stdout logs from backend container",
+          "restart crashed redis container in local stack",
+          "exec interactive bash shell inside worker container",
+          "inspect docker volume mount paths for postgres",
+          "stop all running compose services cleanly now",
+          "check container cpu and memory usage stats",
+          "tag and push local docker image to registry",
+          "list running docker compose containers and tail stdout logs",
+          "restart crashed worker container and prune dangling docker images"
+        ]
+      },
+      "security_audit": {
+        "action": "echo 'Running local firewall & SSH key audit...'",
+        "examples": [
+          "scan open listening tcp ports on localhost",
+          "verify ssh authorized keys and permissions",
+          "check failed login attempts in auth log",
+          "audit python dependencies for known cve advisories",
+          "rotate expired api token in local env file",
+          "check windows defender firewall inbound rules",
+          "verify sha256 checksum of downloaded iso archive",
+          "list active ssh agent identities and keys",
+          "inspect outbound network connections by process id",
+          "confirm tls certificate expiry date for domain",
+          "audit ssh authorized keys and scan open tcp firewall ports",
+          "check auth log failed logins and verify sha256 checksum"
+        ]
+      },
+      "backup_sync": {
+        "action": "echo 'Syncing encrypted local backup snapshot...'",
+        "examples": [
+          "sync project checkpoints to external ssd drive",
+          "create compressed tar archive of research notebooks",
+          "verify incremental backup integrity checksums now",
+          "mirror local documents folder to encrypted vault",
+          "schedule nightly snapshot of continual weights",
+          "restore previous backup snapshot from archive disk",
+          "check free storage space on external backup drive",
+          "exclude pycache and temporary files from backup",
+          "encrypt sensitive jsonl logs before cloud sync",
+          "list recent incremental backup timestamps locally",
+          "sync encrypted backup snapshot to external ssd archive",
+          "create compressed backup archive and verify incremental snapshot"
+        ]
+      },
+      "audio_device": {
+        "action": "echo 'Switching audio output & mic profile...'",
+        "examples": [
+          "switch audio output to bluetooth headphones now",
+          "mute external microphone before joining voice call",
+          "boost speaker volume to seventy five percent",
+          "select usb condenser mic as default input",
+          "test stereo left right headphone audio balance",
+          "lower system notification sound level quickly",
+          "enable noise suppression filter on headset mic",
+          "disconnect wireless earbuds from laptop bluetooth",
+          "check active audio sink latency and sample rate",
+          "unmute laptop speakers for video playback",
+          "switch headphone audio output and mute bluetooth mic",
+          "unmute speakers and check active audio headset mic volume"
+        ]
+      }
+    }
+  },
+  "ood_queries": [
+    "order a large pepperoni pizza with extra mozzarella cheese",
+    "what is the current population of brazil in millions",
+    "play smooth jazz saxophone music on vinyl record",
+    "translate good morning into japanese hiragana characters",
+    "tell me a funny knock knock joke about penguins",
+    "who won the world cup cricket final in nineteen eighty three",
+    "preheat oven to three hundred fifty degrees for sourdough bread",
+    "calculate compound interest on five thousand dollars at six percent",
+    "water the indoor fern plants on the balcony garden",
+    "recommend a mystery novel set in victorian london"
+  ]
+}

@@ -8,10 +8,12 @@ version = "1.0.0"
 description = "AVA - an offline, self-learning personal assistant CLI powered by a from-scratch continual-learning transformer"
 readme = "README.md"
 requires-python = ">=3.9"
+license = {text = "MIT"}
 dependencies = ["numpy>=1.24"]
 keywords = ["assistant", "cli", "continual-learning", "from-scratch", "transformer", "productivity"]
 classifiers = [
     "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
     "Environment :: Console",
     "Topic :: Utilities",
     "Topic :: Scientific/Engineering :: Artificial Intelligence",

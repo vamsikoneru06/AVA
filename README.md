@@ -118,3 +118,7 @@ Set `AVA_HOME` to keep data somewhere other than `~/.ava`. Set `AVA_GPU=1` to tr
 python -m build                                         # wheel + sdist
 pyinstaller --onefile --name ava --add-data "ava/assets;ava/assets" scripts/ava_exe.py   # ava.exe
 ```
+
+## License
+
+[MIT](LICENSE) © 2026 Vamsi Koneru
